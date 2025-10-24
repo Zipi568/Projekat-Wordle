@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rečko</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" type="module"></script>
+</head>
+<body>
+   <h1 id="title">Rečko 
+    <button id="rules-btn">Pravila</button>
+    <button id="stats-btn">Statistika</button>
+</h1>
+
+<div id="rules" class="hidden">
+    <p>Igra traje 6 pokušaja. Unesite reč od 5 slova.  
+    Zelena slova su na tačnom mestu, žuta su u reči ali na pogrešnom mestu, siva nisu u reči.  
+    Pogađajte dok ne pogodite reč ili potrošite sve pokušaje.</p>
+</div>
+
+<hr>
+<br>
+<div id="board"></div>
+<div id="keyboard"></div>
+<br>
+<h1 id="answer"></h1>
+<div id="stats" class="hidden">
+    <h2>Distribucija pokušaja</h2>
+    <ul id="distribution"></ul>
+</div>
+
+
+</body> 
+</html>
